@@ -7,4 +7,4 @@ edition = "2024"
 
 [build-dependencies]
 anyhow = "1.0.100"
-bindgen = "0.71.0"
+bindgen = "0.73.2"
