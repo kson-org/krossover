@@ -110,6 +110,7 @@ this writing, the following features are not supported (and are not planned eith
 - Exposing `suspend` functions.
 - Catching exceptions from outside Kotlin (uncaught exceptions are forbidden).
 - Exposing bare functions (that is, functions defined at the top-level instead of inside a class or object).
+- Running JVM shutdown hooks or waiting for non-daemon JVM threads when the process exits (the JVM is never destroyed).
 
 ## Development
 
