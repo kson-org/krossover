@@ -1,4 +1,4 @@
-@import nl.ochagavia.krossover.codegen.PublicApi
+@import org.kson.krossover.codegen.PublicApi
 
 @param PublicApi publicApi
 #![allow(non_camel_case_types)]

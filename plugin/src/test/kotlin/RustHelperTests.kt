@@ -1,7 +1,7 @@
-import nl.ochagavia.krossover.ClassName
-import nl.ochagavia.krossover.KotlinFunctionParam
-import nl.ochagavia.krossover.KotlinType
-import nl.ochagavia.krossover.codegen.RustHelper
+import org.kson.krossover.ClassName
+import org.kson.krossover.KotlinFunctionParam
+import org.kson.krossover.KotlinType
+import org.kson.krossover.codegen.RustHelper
 import kotlin.test.Test
 import kotlin.test.assertEquals
 

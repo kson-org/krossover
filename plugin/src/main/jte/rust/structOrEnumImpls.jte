@@ -1,7 +1,7 @@
-@import nl.ochagavia.krossover.KotlinClass
-@import nl.ochagavia.krossover.KotlinType
-@import nl.ochagavia.krossover.codegen.*
-@import nl.ochagavia.krossover.codegen.IndentedContent
+@import org.kson.krossover.KotlinClass
+@import org.kson.krossover.KotlinType
+@import org.kson.krossover.codegen.*
+@import org.kson.krossover.codegen.IndentedContent
 
 @param PublicApi publicApi
 @param KotlinClass clazz

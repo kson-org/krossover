@@ -1,10 +1,10 @@
-@import nl.ochagavia.krossover.ClassName
-@import nl.ochagavia.krossover.KotlinFunction
-@import nl.ochagavia.krossover.codegen.PublicApi
-@import nl.ochagavia.krossover.codegen.IndentedContent
-@import nl.ochagavia.krossover.codegen.JniHelper
-@import nl.ochagavia.krossover.codegen.PythonHelper
-@import nl.ochagavia.krossover.codegen.IdentHelper
+@import org.kson.krossover.ClassName
+@import org.kson.krossover.KotlinFunction
+@import org.kson.krossover.codegen.PublicApi
+@import org.kson.krossover.codegen.IndentedContent
+@import org.kson.krossover.codegen.JniHelper
+@import org.kson.krossover.codegen.PythonHelper
+@import org.kson.krossover.codegen.IdentHelper
 
 @param PublicApi publicApi
 @param ClassName className

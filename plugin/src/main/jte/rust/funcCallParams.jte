@@ -1,6 +1,6 @@
-@import nl.ochagavia.krossover.KotlinFunctionParam
-@import nl.ochagavia.krossover.codegen.IdentHelper
-@import nl.ochagavia.krossover.codegen.RustHelper
+@import org.kson.krossover.KotlinFunctionParam
+@import org.kson.krossover.codegen.IdentHelper
+@import org.kson.krossover.codegen.RustHelper
 @import java.util.List
 
 @param List<KotlinFunctionParam> functionParams

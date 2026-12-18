@@ -1,10 +1,10 @@
-@import nl.ochagavia.krossover.KotlinClass
-@import nl.ochagavia.krossover.codegen.*
-@import nl.ochagavia.krossover.KotlinType
-@import nl.ochagavia.krossover.codegen.IndentedContent
-@import nl.ochagavia.krossover.codegen.JniHelper
-@import nl.ochagavia.krossover.codegen.IdentHelper
-@import nl.ochagavia.krossover.codegen.PythonHelper
+@import org.kson.krossover.KotlinClass
+@import org.kson.krossover.codegen.*
+@import org.kson.krossover.KotlinType
+@import org.kson.krossover.codegen.IndentedContent
+@import org.kson.krossover.codegen.JniHelper
+@import org.kson.krossover.codegen.IdentHelper
+@import org.kson.krossover.codegen.PythonHelper
 @import java.util.ArrayList
 
 @param PublicApi publicApi

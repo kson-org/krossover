@@ -1,5 +1,5 @@
-import nl.ochagavia.krossover.ClassName
 import org.junit.Test
+import org.kson.krossover.ClassName
 import kotlin.test.assertEquals
 
 class ClassNameTest {

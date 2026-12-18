@@ -1,7 +1,7 @@
 @import gg.jte.support.ForSupport
-@import nl.ochagavia.krossover.KotlinEnum
-@import nl.ochagavia.krossover.codegen.IndentedContent
-@import nl.ochagavia.krossover.codegen.PythonHelper
+@import org.kson.krossover.KotlinEnum
+@import org.kson.krossover.codegen.IndentedContent
+@import org.kson.krossover.codegen.PythonHelper
 @param KotlinEnum enumClass
 
 class ${PythonHelper.classDefName(enumClass.getName())}(Enum):

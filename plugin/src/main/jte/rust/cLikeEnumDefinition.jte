@@ -1,6 +1,6 @@
 @import gg.jte.support.ForSupport
-@import nl.ochagavia.krossover.KotlinEnum
-@import nl.ochagavia.krossover.codegen.*
+@import org.kson.krossover.KotlinEnum
+@import org.kson.krossover.codegen.*
 
 @param KotlinEnum clazz
 !{var enumName = clazz.getName().unqualifiedName();}

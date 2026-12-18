@@ -1,51 +1,54 @@
+import com.vanniktech.maven.publish.JavadocJar
+import com.vanniktech.maven.publish.KotlinJvm
+import com.vanniktech.maven.publish.SourcesJar
+
 plugins {
     kotlin("jvm")
-    `maven-publish`
-    signing
+    id("com.vanniktech.maven.publish")
 }
 
 repositories {
     mavenCentral()
 }
 
-publishing {
-    publications {
-        create<MavenPublication>("mavenJava") {
-            from(components["java"])
+mavenPublishing {
+    configure(KotlinJvm(javadocJar = JavadocJar.Javadoc(), sourcesJar = SourcesJar.Sources()))
+    publishToMavenCentral(automaticRelease = false)
+    signAllPublications()
 
-            pom {
-                licenses {
-                    license {
-                        name.set("Apache-2.0")
-                        url.set("https://www.apache.org/licenses/LICENSE-2.0.txt")
-                    }
-                }
+    pom {
+        url.set("https://github.com/kson-org/krossover")
 
-                developers {
-                    developer {
-                        id.set("aochagavia")
-                        name.set("Adolfo Ochagavía")
-                        email.set("maven-central@adolfo.ochagavia.nl")
-                    }
-                }
-
-                scm {
-                    connection.set("scm:git:https://github.com/aochagavia/krossover.git")
-                    developerConnection.set("scm:git:git@github.com:aochagavia/krossover.git")
-                    url.set("https://github.com/aochagavia/krossover")
-                }
+        licenses {
+            license {
+                name.set("Apache-2.0")
+                url.set("https://www.apache.org/licenses/LICENSE-2.0.txt")
             }
         }
-    }
 
-    repositories {
-        // Write publications into a local folder that we'll zip and upload
-        // (the automation story between Gradle and Maven Central is... painful)
-        maven {
-            name = "bundle"
-            url = uri(project.projectDir.parentFile.resolve("build/maven-bundle"))
+        developers {
+            developer {
+                id.set("aochagavia")
+                name.set("Adolfo Ochagavía")
+                email.set("maven-central@adolfo.ochagavia.nl")
+            }
+            developer {
+                id.set("holodorum")
+                name.set("Bart Dubbeldam")
+                email.set("bartdubbeldam2000@gmail.com")
+            }
         }
 
+        scm {
+            connection.set("scm:git:https://github.com/kson-org/krossover.git")
+            developerConnection.set("scm:git:git@github.com:kson-org/krossover.git")
+            url.set("https://github.com/kson-org/krossover")
+        }
+    }
+}
+
+publishing {
+    repositories {
         // Useful for local development
         maven {
             name = "dev"
@@ -54,31 +57,15 @@ publishing {
     }
 }
 
-signing {
-    this.setRequired({
-        gradle.taskGraph.allTasks.any {
-            it.name.contains("publishMavenJavaPublicationToBundleRepository")
-        }
-    })
-
-    useInMemoryPgpKeys(
-        project.findProperty("signingInMemoryKey") as String?,
-        project.findProperty("signingInMemoryKeyPassword") as String?,
-    )
-
-    sign(publishing.publications["mavenJava"])
-}
-
 // Configure artifact
-group = "nl.ochagavia.krossover"
-version = "1.0.9-SNAPSHOT"
+group = "org.kson"
+val releaseVersion = "1.0.9"
+version = if (findProperty("release") == "true") releaseVersion else "$releaseVersion-SNAPSHOT"
 
 // Configure java version
 val javaVersion = 11
 
 java {
-    withSourcesJar()
-    withJavadocJar()
     toolchain {
         languageVersion.set(JavaLanguageVersion.of(25))
         vendor.set(JvmVendorSpec.GRAAL_VM)

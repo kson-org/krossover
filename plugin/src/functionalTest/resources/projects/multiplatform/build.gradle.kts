@@ -1,6 +1,6 @@
 plugins {
     kotlin("multiplatform") version "2.2.20"
-    id("nl.ochagavia.krossover")
+    id("org.kson.krossover")
 }
 
 repositories {

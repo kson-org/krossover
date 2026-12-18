@@ -1,8 +1,8 @@
-@import nl.ochagavia.krossover.KotlinFunctionParam
-@import nl.ochagavia.krossover.codegen.IdentHelper
-@import nl.ochagavia.krossover.codegen.IndentedContent
-@import nl.ochagavia.krossover.codegen.PublicApi
-@import nl.ochagavia.krossover.codegen.PythonHelper
+@import org.kson.krossover.KotlinFunctionParam
+@import org.kson.krossover.codegen.IdentHelper
+@import org.kson.krossover.codegen.IndentedContent
+@import org.kson.krossover.codegen.PublicApi
+@import org.kson.krossover.codegen.PythonHelper
 @import java.util.List
 
 @param PublicApi publicApi

@@ -14,23 +14,17 @@ val pluginAndDeps = listOf("shared-internals", "ksp-processor", "plugin")
 // Useful for local development and testing
 val publishDev by tasks.registering {
     pluginAndDeps.forEach {
-        dependsOn(gradle.includedBuild(it).task(":publishMavenJavaPublicationToDevRepository"))
+        dependsOn(gradle.includedBuild(it).task(":publishAllPublicationsToDevRepository"))
     }
 }
 
-tasks.register<Zip>("bundleZipForMavenCentral") {
+tasks.register("publishToMavenCentral") {
     group = "publishing"
-    description = "Zips the locally published Maven repository for manual upload."
+    description = "Uploads the plugin and its dependencies to the Maven Central Portal, one deployment per module."
 
     pluginAndDeps.forEach {
-        dependsOn(gradle.includedBuild(it).task(":publishMavenJavaPublicationToBundleRepository"))
+        dependsOn(gradle.includedBuild(it).task(":publishToMavenCentral"))
     }
-
-    // Zip the contents of the generated Maven repo layout
-    from(layout.buildDirectory.dir("maven-bundle"))
-
-    archiveFileName.set("maven-central-bundle-${project.version}.zip")
-    destinationDirectory.set(layout.buildDirectory.dir("distributions"))
 }
 
 tasks.register("unitTest") {

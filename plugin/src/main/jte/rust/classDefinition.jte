@@ -1,5 +1,5 @@
-@import nl.ochagavia.krossover.KotlinClass
-@import nl.ochagavia.krossover.codegen.*
+@import org.kson.krossover.KotlinClass
+@import org.kson.krossover.codegen.*
 
 @param PublicApi publicApi
 @param KotlinClass clazz

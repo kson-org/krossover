@@ -1,4 +1,4 @@
-@import nl.ochagavia.krossover.codegen.PublicApi
+@import org.kson.krossover.codegen.PublicApi
 
 @param PublicApi publicApi
 from __future__ import annotations

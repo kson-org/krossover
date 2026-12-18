@@ -1,4 +1,4 @@
-import nl.ochagavia.krossover.codegen.IdentHelper
+import org.kson.krossover.codegen.IdentHelper
 import kotlin.test.Test
 import kotlin.test.assertEquals
 

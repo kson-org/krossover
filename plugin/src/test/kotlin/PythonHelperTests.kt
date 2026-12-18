@@ -1,11 +1,11 @@
-import nl.ochagavia.krossover.ClassName
-import nl.ochagavia.krossover.KotlinFunctionParam
-import nl.ochagavia.krossover.KotlinLibrary
-import nl.ochagavia.krossover.KotlinType
-import nl.ochagavia.krossover.codegen.ClassHierarchy
-import nl.ochagavia.krossover.codegen.PublicApi
-import nl.ochagavia.krossover.codegen.PythonHelper
-import nl.ochagavia.krossover.codegen.RustConfig
+import org.kson.krossover.ClassName
+import org.kson.krossover.KotlinFunctionParam
+import org.kson.krossover.KotlinLibrary
+import org.kson.krossover.KotlinType
+import org.kson.krossover.codegen.ClassHierarchy
+import org.kson.krossover.codegen.PublicApi
+import org.kson.krossover.codegen.PythonHelper
+import org.kson.krossover.codegen.RustConfig
 import kotlin.test.Test
 import kotlin.test.assertEquals
 
